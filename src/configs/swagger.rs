@@ -1,5 +1,5 @@
-use crate::modules::authentication::model::*;
-use crate::modules::authentication::service::*;
+use crate::modules::authentication::handler::auth::*;
+use crate::modules::authentication::schemas::schemas::*;
 use actix_web::web;
 use utoipa::OpenApi;
 use utoipa_swagger_ui::SwaggerUi;
@@ -11,7 +11,5 @@ use utoipa_swagger_ui::SwaggerUi;
 pub struct ApiDoc;
 
 pub fn swagger_routes(cfg: &mut web::ServiceConfig) {
-    cfg.service(
-        SwaggerUi::new("/swagger-ui/{_:.*}").url("/api-docs/openapi.json", ApiDoc::openapi()),
-    );
+    cfg.service(SwaggerUi::new("/docs/{_:.*}").url("/api-docs/openapi.json", ApiDoc::openapi()));
 }

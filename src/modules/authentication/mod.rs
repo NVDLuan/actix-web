@@ -1,7 +1,9 @@
-mod crud;
-pub mod model;
-pub mod endpoint;
-pub(crate) mod service;
-mod utils;
+pub mod handler;
 pub mod middleware;
-mod auth;
+pub mod model;
+mod repository;
+pub mod router;
+mod security;
+mod service;
+mod utils;
+pub mod schemas;

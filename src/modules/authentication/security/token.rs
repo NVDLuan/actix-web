@@ -1,7 +1,7 @@
-use jsonwebtoken::{encode, decode, Header, Validation, EncodingKey, DecodingKey};
-use serde::{Serialize, Deserialize};
-use chrono::{Utc, Duration};
+use chrono::{Duration, Utc};
+use jsonwebtoken::{encode, EncodingKey, Header};
 use rand::Rng;
+use serde::{Deserialize, Serialize};
 
 const SECRET_KEY: &[u8] = b"your_secret_key";
 

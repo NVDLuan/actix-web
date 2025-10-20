@@ -4,16 +4,13 @@ use dotenv::dotenv;
 use std::env;
 use tracing::info;
 use tracing_appender::rolling;
-use tracing_subscriber::fmt::writer::MakeWriterExt;
 use tracing_subscriber::fmt;
-use crate::modules::authentication::middleware::AuthMiddleware;
+use tracing_subscriber::fmt::writer::MakeWriterExt;
 
-mod router;
-mod modules;
 mod configs;
+mod modules;
+mod router;
 mod utils;
-
-mod migration;
 
 #[actix_web::main]
 async fn main() -> std::io::Result<()> {
@@ -29,14 +26,12 @@ async fn main() -> std::io::Result<()> {
     info!("Ứng dụng đã khởi động!");
     let port = env::var("PORT").unwrap_or_else(|_| "8080".to_string());
     let db_pool = configs::database::establish_connection().await; // GỌI ASYNC!
-    // migration::run_migration(&db_pool).await.expect("Migration failed");
 
     info!("🚀 Server running on port {}", port);
 
     HttpServer::new(move || {
         App::new()
             .app_data(web::Data::new(db_pool.clone()))
-            .wrap(AuthMiddleware { db: db_pool.clone().into() })
             .configure(router::init_routes) // Load routes
             .configure(swagger_routes) // add swagger
     })

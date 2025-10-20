@@ -1,0 +1,136 @@
+[2m2025-10-17T07:47:07.305474Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m Ứng dụng đã khởi động!
+[2m2025-10-17T07:48:37.380959Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m Ứng dụng đã khởi động!
+[2m2025-10-17T07:49:13.660482Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m Ứng dụng đã khởi động!
+[2m2025-10-17T07:49:13.704131Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m 🚀 Server running on port 8080
+[2m2025-10-17T07:49:13.706712Z[0m [32m INFO[0m [2mactix_server::builder[0m[2m:[0m starting 8 workers
+[2m2025-10-17T07:49:13.706752Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m Actix runtime found; starting in Actix runtime
+[2m2025-10-17T07:49:13.706766Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m starting service: "actix-web-service-127.0.0.1:8080", workers: 8, listening on: 127.0.0.1:8080
+[2m2025-10-17T07:51:39.723245Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m SIGINT received; starting forced shutdown
+[2m2025-10-17T07:51:39.723390Z[0m [32m INFO[0m [2mactix_server::accept[0m[2m:[0m accept thread stopped
+[2m2025-10-17T07:51:39.723442Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T07:51:39.723442Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T07:51:39.723443Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T07:51:39.723464Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T07:51:39.723480Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T07:51:39.723557Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T07:51:39.723465Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T07:51:39.723593Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T07:51:41.000867Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m Ứng dụng đã khởi động!
+[2m2025-10-17T07:51:41.028927Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m 🚀 Server running on port 8080
+[2m2025-10-17T07:51:41.029198Z[0m [32m INFO[0m [2mactix_server::builder[0m[2m:[0m starting 8 workers
+[2m2025-10-17T07:51:41.029243Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m Actix runtime found; starting in Actix runtime
+[2m2025-10-17T07:51:41.029263Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m starting service: "actix-web-service-127.0.0.1:8080", workers: 8, listening on: 127.0.0.1:8080
+[2m2025-10-17T07:55:00.273002Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m SIGINT received; starting forced shutdown
+[2m2025-10-17T07:55:00.273559Z[0m [32m INFO[0m [2mactix_server::accept[0m[2m:[0m accept thread stopped
+[2m2025-10-17T07:55:00.273658Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T07:55:00.273665Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T07:55:00.273669Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T07:55:00.273665Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T07:55:00.273665Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T07:55:00.273697Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T07:55:00.273699Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T07:55:00.273810Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T07:55:14.510072Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m Ứng dụng đã khởi động!
+[2m2025-10-17T07:55:14.552984Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m 🚀 Server running on port 8080
+[2m2025-10-17T07:55:14.553184Z[0m [32m INFO[0m [2mactix_server::builder[0m[2m:[0m starting 8 workers
+[2m2025-10-17T07:55:14.553205Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m Actix runtime found; starting in Actix runtime
+[2m2025-10-17T07:55:14.553216Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m starting service: "actix-web-service-0.0.0.0:8080", workers: 8, listening on: 0.0.0.0:8080
+[2m2025-10-17T08:01:15.305839Z[0m [32m INFO[0m [2msqlx::query[0m[2m:[0m [3msummary[0m[2m=[0m"SELECT \"users\".\"id\", \"users\".\"name\", \"users\".\"email\", …" [3mdb.statement[0m[2m=[0m"\n\nSELECT\n  \"users\".\"id\",\n  \"users\".\"name\",\n  \"users\".\"email\",\n  \"users\".\"password\",\n  \"users\".\"latest_login\",\n  \"users\".\"created_at\",\n  \"users\".\"updated_at\"\nFROM\n  \"users\"\n" [3mrows_affected[0m[2m=[0m0 [3mrows_returned[0m[2m=[0m0 [3melapsed[0m[2m=[0m8.117356ms [3melapsed_secs[0m[2m=[0m0.008117356
+[2m2025-10-17T08:03:19.319112Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m Ứng dụng đã khởi động!
+[2m2025-10-17T08:03:19.361649Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m 🚀 Server running on port 8080
+[2m2025-10-17T08:03:44.873064Z[0m [32m INFO[0m [2msqlx::query[0m[2m:[0m [3msummary[0m[2m=[0m"SELECT \"users\".\"id\", \"users\".\"name\", \"users\".\"email\", …" [3mdb.statement[0m[2m=[0m"\n\nSELECT\n  \"users\".\"id\",\n  \"users\".\"name\",\n  \"users\".\"email\",\n  \"users\".\"password\",\n  \"users\".\"latest_login\",\n  \"users\".\"created_at\",\n  \"users\".\"updated_at\"\nFROM\n  \"users\"\n" [3mrows_affected[0m[2m=[0m0 [3mrows_returned[0m[2m=[0m0 [3melapsed[0m[2m=[0m26.09665ms [3melapsed_secs[0m[2m=[0m0.02609665
+[2m2025-10-17T08:04:31.244641Z[0m [32m INFO[0m [2msqlx::query[0m[2m:[0m [3msummary[0m[2m=[0m"INSERT INTO \"users\" (\"name\", …" [3mdb.statement[0m[2m=[0m"\n\nINSERT INTO\n  \"users\" (\"name\", \"email\", \"password\")\nVALUES\n  ($1, $2, $3)\nRETURNING\n  \"id\",\n  \"name\",\n  \"email\",\n  \"password\",\n  \"latest_login\",\n  \"created_at\",\n  \"updated_at\"\n" [3mrows_affected[0m[2m=[0m0 [3mrows_returned[0m[2m=[0m1 [3melapsed[0m[2m=[0m1.76255ms [3melapsed_secs[0m[2m=[0m0.00176255
+[2m2025-10-17T08:04:36.707882Z[0m [32m INFO[0m [2muntitled::modules::authentication::service[0m[2m:[0m Service: call login
+[2m2025-10-17T08:04:36.710552Z[0m [32m INFO[0m [2msqlx::query[0m[2m:[0m [3msummary[0m[2m=[0m"SELECT \"users\".\"id\", \"users\".\"name\", \"users\".\"email\", …" [3mdb.statement[0m[2m=[0m"\n\nSELECT\n  \"users\".\"id\",\n  \"users\".\"name\",\n  \"users\".\"email\",\n  \"users\".\"password\",\n  \"users\".\"latest_login\",\n  \"users\".\"created_at\",\n  \"users\".\"updated_at\"\nFROM\n  \"users\"\nWHERE\n  \"users\".\"email\" = $1\nLIMIT\n  $2\n" [3mrows_affected[0m[2m=[0m0 [3mrows_returned[0m[2m=[0m1 [3melapsed[0m[2m=[0m1.101042ms [3melapsed_secs[0m[2m=[0m0.001101042
+[2m2025-10-17T08:04:37.043611Z[0m [32m INFO[0m [2muntitled::modules::authentication::service[0m[2m:[0m set cookie
+[2m2025-10-17T08:04:57.705243Z[0m [32m INFO[0m [2msqlx::query[0m[2m:[0m [3msummary[0m[2m=[0m"SELECT \"users\".\"id\", \"users\".\"name\", \"users\".\"email\", …" [3mdb.statement[0m[2m=[0m"\n\nSELECT\n  \"users\".\"id\",\n  \"users\".\"name\",\n  \"users\".\"email\",\n  \"users\".\"password\",\n  \"users\".\"latest_login\",\n  \"users\".\"created_at\",\n  \"users\".\"updated_at\"\nFROM\n  \"users\"\n" [3mrows_affected[0m[2m=[0m1 [3mrows_returned[0m[2m=[0m1 [3melapsed[0m[2m=[0m265.865µs [3melapsed_secs[0m[2m=[0m0.000265865
+[2m2025-10-17T08:05:09.000586Z[0m [32m INFO[0m [2msqlx::query[0m[2m:[0m [3msummary[0m[2m=[0m"SELECT \"users\".\"id\", \"users\".\"name\", \"users\".\"email\", …" [3mdb.statement[0m[2m=[0m"\n\nSELECT\n  \"users\".\"id\",\n  \"users\".\"name\",\n  \"users\".\"email\",\n  \"users\".\"password\",\n  \"users\".\"latest_login\",\n  \"users\".\"created_at\",\n  \"users\".\"updated_at\"\nFROM\n  \"users\"\n" [3mrows_affected[0m[2m=[0m1 [3mrows_returned[0m[2m=[0m1 [3melapsed[0m[2m=[0m333.181µs [3melapsed_secs[0m[2m=[0m0.000333181
+[2m2025-10-17T08:05:09.521350Z[0m [32m INFO[0m [2msqlx::query[0m[2m:[0m [3msummary[0m[2m=[0m"SELECT \"users\".\"id\", \"users\".\"name\", \"users\".\"email\", …" [3mdb.statement[0m[2m=[0m"\n\nSELECT\n  \"users\".\"id\",\n  \"users\".\"name\",\n  \"users\".\"email\",\n  \"users\".\"password\",\n  \"users\".\"latest_login\",\n  \"users\".\"created_at\",\n  \"users\".\"updated_at\"\nFROM\n  \"users\"\n" [3mrows_affected[0m[2m=[0m1 [3mrows_returned[0m[2m=[0m1 [3melapsed[0m[2m=[0m198.907µs [3melapsed_secs[0m[2m=[0m0.000198907
+[2m2025-10-17T08:05:09.713338Z[0m [32m INFO[0m [2msqlx::query[0m[2m:[0m [3msummary[0m[2m=[0m"SELECT \"users\".\"id\", \"users\".\"name\", \"users\".\"email\", …" [3mdb.statement[0m[2m=[0m"\n\nSELECT\n  \"users\".\"id\",\n  \"users\".\"name\",\n  \"users\".\"email\",\n  \"users\".\"password\",\n  \"users\".\"latest_login\",\n  \"users\".\"created_at\",\n  \"users\".\"updated_at\"\nFROM\n  \"users\"\n" [3mrows_affected[0m[2m=[0m1 [3mrows_returned[0m[2m=[0m1 [3melapsed[0m[2m=[0m201.999µs [3melapsed_secs[0m[2m=[0m0.000201999
+[2m2025-10-17T08:05:09.889540Z[0m [32m INFO[0m [2msqlx::query[0m[2m:[0m [3msummary[0m[2m=[0m"SELECT \"users\".\"id\", \"users\".\"name\", \"users\".\"email\", …" [3mdb.statement[0m[2m=[0m"\n\nSELECT\n  \"users\".\"id\",\n  \"users\".\"name\",\n  \"users\".\"email\",\n  \"users\".\"password\",\n  \"users\".\"latest_login\",\n  \"users\".\"created_at\",\n  \"users\".\"updated_at\"\nFROM\n  \"users\"\n" [3mrows_affected[0m[2m=[0m1 [3mrows_returned[0m[2m=[0m1 [3melapsed[0m[2m=[0m180.975µs [3melapsed_secs[0m[2m=[0m0.000180975
+[2m2025-10-17T08:05:10.065229Z[0m [32m INFO[0m [2msqlx::query[0m[2m:[0m [3msummary[0m[2m=[0m"SELECT \"users\".\"id\", \"users\".\"name\", \"users\".\"email\", …" [3mdb.statement[0m[2m=[0m"\n\nSELECT\n  \"users\".\"id\",\n  \"users\".\"name\",\n  \"users\".\"email\",\n  \"users\".\"password\",\n  \"users\".\"latest_login\",\n  \"users\".\"created_at\",\n  \"users\".\"updated_at\"\nFROM\n  \"users\"\n" [3mrows_affected[0m[2m=[0m1 [3mrows_returned[0m[2m=[0m1 [3melapsed[0m[2m=[0m182.437µs [3melapsed_secs[0m[2m=[0m0.000182437
+[2m2025-10-17T08:05:10.233217Z[0m [32m INFO[0m [2msqlx::query[0m[2m:[0m [3msummary[0m[2m=[0m"SELECT \"users\".\"id\", \"users\".\"name\", \"users\".\"email\", …" [3mdb.statement[0m[2m=[0m"\n\nSELECT\n  \"users\".\"id\",\n  \"users\".\"name\",\n  \"users\".\"email\",\n  \"users\".\"password\",\n  \"users\".\"latest_login\",\n  \"users\".\"created_at\",\n  \"users\".\"updated_at\"\nFROM\n  \"users\"\n" [3mrows_affected[0m[2m=[0m1 [3mrows_returned[0m[2m=[0m1 [3melapsed[0m[2m=[0m153.858µs [3melapsed_secs[0m[2m=[0m0.000153858
+[2m2025-10-17T08:07:55.175548Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m SIGINT received; starting forced shutdown
+[2m2025-10-17T08:07:55.175677Z[0m [32m INFO[0m [2mactix_server::accept[0m[2m:[0m accept thread stopped
+[2m2025-10-17T08:07:55.175709Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:07:55.175727Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:07:55.175740Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:07:55.175741Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:07:55.175852Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:07:55.175898Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:07:55.175915Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:07:55.175911Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:08:08.829958Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m Ứng dụng đã khởi động!
+[2m2025-10-17T08:08:08.861499Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m 🚀 Server running on port 8080
+[2m2025-10-17T08:08:08.861770Z[0m [32m INFO[0m [2mactix_server::builder[0m[2m:[0m starting 8 workers
+[2m2025-10-17T08:08:08.861821Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m Actix runtime found; starting in Actix runtime
+[2m2025-10-17T08:08:08.861846Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m starting service: "actix-web-service-0.0.0.0:8080", workers: 8, listening on: 0.0.0.0:8080
+[2m2025-10-17T08:08:34.906783Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m SIGINT received; starting forced shutdown
+[2m2025-10-17T08:08:34.906900Z[0m [32m INFO[0m [2mactix_server::accept[0m[2m:[0m accept thread stopped
+[2m2025-10-17T08:08:34.906935Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:08:34.906938Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:08:34.907061Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:08:34.907125Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:08:34.907204Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:08:34.907235Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:08:34.907316Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:08:34.907315Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:08:40.486120Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m Ứng dụng đã khởi động!
+[2m2025-10-17T08:08:40.516820Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m 🚀 Server running on port 8080
+[2m2025-10-17T08:08:40.517031Z[0m [32m INFO[0m [2mactix_server::builder[0m[2m:[0m starting 8 workers
+[2m2025-10-17T08:08:40.517059Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m Actix runtime found; starting in Actix runtime
+[2m2025-10-17T08:08:40.517075Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m starting service: "actix-web-service-0.0.0.0:8080", workers: 8, listening on: 0.0.0.0:8080
+[2m2025-10-17T08:08:47.466964Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m SIGINT received; starting forced shutdown
+[2m2025-10-17T08:08:47.467171Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:08:47.467321Z[0m [32m INFO[0m [2mactix_server::accept[0m[2m:[0m accept thread stopped
+[2m2025-10-17T08:08:47.467340Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:08:47.467372Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:08:47.467409Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:08:47.467453Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:08:47.467490Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:08:47.467514Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:08:47.467632Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:08:51.490369Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m Ứng dụng đã khởi động!
+[2m2025-10-17T08:08:51.520160Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m 🚀 Server running on port 8080
+[2m2025-10-17T08:08:51.520508Z[0m [32m INFO[0m [2mactix_server::builder[0m[2m:[0m starting 8 workers
+[2m2025-10-17T08:08:51.520566Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m Actix runtime found; starting in Actix runtime
+[2m2025-10-17T08:08:51.520586Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m starting service: "actix-web-service-0.0.0.0:8080", workers: 8, listening on: 0.0.0.0:8080
+[2m2025-10-17T08:10:48.190373Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m SIGINT received; starting forced shutdown
+[2m2025-10-17T08:10:48.190489Z[0m [32m INFO[0m [2mactix_server::accept[0m[2m:[0m accept thread stopped
+[2m2025-10-17T08:10:48.190537Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:10:48.190545Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:10:48.190686Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:10:48.190737Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:10:48.190882Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:10:48.190886Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:10:48.190910Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:10:48.190947Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:10:52.606243Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m Ứng dụng đã khởi động!
+[2m2025-10-17T08:10:52.635742Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m 🚀 Server running on port 8080
+[2m2025-10-17T08:10:52.636021Z[0m [32m INFO[0m [2mactix_server::builder[0m[2m:[0m starting 8 workers
+[2m2025-10-17T08:10:52.636066Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m Actix runtime found; starting in Actix runtime
+[2m2025-10-17T08:10:52.636086Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m starting service: "actix-web-service-127.0.0.1:8080", workers: 8, listening on: 127.0.0.1:8080
+[2m2025-10-17T08:11:03.694557Z[0m [32m INFO[0m [2muntitled::modules::authentication::service[0m[2m:[0m Service: call login
+[2m2025-10-17T08:11:03.708399Z[0m [32m INFO[0m [2msqlx::query[0m[2m:[0m [3msummary[0m[2m=[0m"SELECT \"users\".\"id\", \"users\".\"name\", \"users\".\"email\", …" [3mdb.statement[0m[2m=[0m"\n\nSELECT\n  \"users\".\"id\",\n  \"users\".\"name\",\n  \"users\".\"email\",\n  \"users\".\"password\",\n  \"users\".\"latest_login\",\n  \"users\".\"created_at\",\n  \"users\".\"updated_at\"\nFROM\n  \"users\"\nWHERE\n  \"users\".\"email\" = $1\nLIMIT\n  $2\n" [3mrows_affected[0m[2m=[0m0 [3mrows_returned[0m[2m=[0m1 [3melapsed[0m[2m=[0m11.703644ms [3melapsed_secs[0m[2m=[0m0.011703644
+[2m2025-10-17T08:11:04.038525Z[0m [32m INFO[0m [2muntitled::modules::authentication::service[0m[2m:[0m set cookie
+[2m2025-10-17T08:11:04.408537Z[0m [32m INFO[0m [2muntitled::modules::authentication::service[0m[2m:[0m Service: call login
+[2m2025-10-17T08:11:04.411173Z[0m [32m INFO[0m [2msqlx::query[0m[2m:[0m [3msummary[0m[2m=[0m"SELECT \"users\".\"id\", \"users\".\"name\", \"users\".\"email\", …" [3mdb.statement[0m[2m=[0m"\n\nSELECT\n  \"users\".\"id\",\n  \"users\".\"name\",\n  \"users\".\"email\",\n  \"users\".\"password\",\n  \"users\".\"latest_login\",\n  \"users\".\"created_at\",\n  \"users\".\"updated_at\"\nFROM\n  \"users\"\nWHERE\n  \"users\".\"email\" = $1\nLIMIT\n  $2\n" [3mrows_affected[0m[2m=[0m0 [3mrows_returned[0m[2m=[0m1 [3melapsed[0m[2m=[0m422.568µs [3melapsed_secs[0m[2m=[0m0.000422568
+[2m2025-10-17T08:11:04.753573Z[0m [32m INFO[0m [2muntitled::modules::authentication::service[0m[2m:[0m set cookie
+[2m2025-10-17T08:11:05.005113Z[0m [32m INFO[0m [2muntitled::modules::authentication::service[0m[2m:[0m Service: call login
+[2m2025-10-17T08:11:05.007494Z[0m [32m INFO[0m [2msqlx::query[0m[2m:[0m [3msummary[0m[2m=[0m"SELECT \"users\".\"id\", \"users\".\"name\", \"users\".\"email\", …" [3mdb.statement[0m[2m=[0m"\n\nSELECT\n  \"users\".\"id\",\n  \"users\".\"name\",\n  \"users\".\"email\",\n  \"users\".\"password\",\n  \"users\".\"latest_login\",\n  \"users\".\"created_at\",\n  \"users\".\"updated_at\"\nFROM\n  \"users\"\nWHERE\n  \"users\".\"email\" = $1\nLIMIT\n  $2\n" [3mrows_affected[0m[2m=[0m0 [3mrows_returned[0m[2m=[0m1 [3melapsed[0m[2m=[0m332.502µs [3melapsed_secs[0m[2m=[0m0.000332502
+[2m2025-10-17T08:11:05.336132Z[0m [32m INFO[0m [2muntitled::modules::authentication::service[0m[2m:[0m set cookie
+[2m2025-10-17T08:15:38.828191Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m SIGINT received; starting forced shutdown
+[2m2025-10-17T08:15:38.828422Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:15:38.828410Z[0m [32m INFO[0m [2mactix_server::accept[0m[2m:[0m accept thread stopped
+[2m2025-10-17T08:15:38.828426Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:15:38.828462Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:15:38.828511Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:15:38.828768Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:15:38.828771Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:15:38.828789Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:15:38.828809Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-17T08:15:42.990464Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m Ứng dụng đã khởi động!
+[2m2025-10-17T08:15:43.017266Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m 🚀 Server running on port 8080
+[2m2025-10-17T08:15:43.017538Z[0m [32m INFO[0m [2mactix_server::builder[0m[2m:[0m starting 8 workers
+[2m2025-10-17T08:15:43.017589Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m Actix runtime found; starting in Actix runtime
+[2m2025-10-17T08:15:43.017604Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m starting service: "actix-web-service-127.0.0.1:8080", workers: 8, listening on: 127.0.0.1:8080

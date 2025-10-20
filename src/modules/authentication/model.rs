@@ -1,7 +1,5 @@
-use serde::{Deserialize, Serialize};
-use utoipa::ToSchema;
-
 use sea_orm::entity::prelude::*;
+use serde::Serialize;
 
 #[derive(Clone, Debug, Serialize, DeriveEntityModel)]
 #[sea_orm(table_name = "users")]
@@ -20,15 +18,3 @@ pub struct Model {
 pub enum Relation {}
 
 impl ActiveModelBehavior for ActiveModel {}
-
-#[derive(Deserialize, ToSchema)]
-pub struct NewUser {
-    pub name: String,
-    pub email: String,
-    pub password: String,
-}
-#[derive(Deserialize, ToSchema)]
-pub struct LoginRequest {
-    pub email: String,
-    pub password: String,
-}
