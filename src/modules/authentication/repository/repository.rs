@@ -12,7 +12,7 @@ impl UserRepository {
         name: &str,
         email: &str,
         password: &str,
-    ) -> Result<(), sea_orm::DbErr> {
+    ) -> Result<UserModel, sea_orm::DbErr> {
         let user = UserActiveModel {
             name: Set(name.to_string()),
             email: Set(email.to_string()),
@@ -20,8 +20,8 @@ impl UserRepository {
             ..Default::default()
         };
 
-        user.insert(db).await?;
-        Ok(())
+        let user = user.insert(db).await?;
+        Ok(user)
     }
 
     pub async fn fetch_all_users(

@@ -67,3 +67,58 @@
 [2m2025-10-20T02:57:20.395776Z[0m [32m INFO[0m [2muntitled::modules::authentication::handler::auth[0m[2m:[0m set cookie
 [2m2025-10-20T02:57:24.398280Z[0m [32m INFO[0m [2muntitled::modules::authentication::handler::auth[0m[2m:[0m Handler: call login
 [2m2025-10-20T02:57:24.400355Z[0m [32m INFO[0m [2msqlx::query[0m[2m:[0m [3msummary[0m[2m=[0m"SELECT \"users\".\"id\", \"users\".\"name\", \"users\".\"email\", …" [3mdb.statement[0m[2m=[0m"\n\nSELECT\n  \"users\".\"id\",\n  \"users\".\"name\",\n  \"users\".\"email\",\n  \"users\".\"password\",\n  \"users\".\"latest_login\",\n  \"users\".\"created_at\",\n  \"users\".\"updated_at\"\nFROM\n  \"users\"\nWHERE\n  \"users\".\"email\" = $1\nLIMIT\n  $2\n" [3mrows_affected[0m[2m=[0m0 [3mrows_returned[0m[2m=[0m1 [3melapsed[0m[2m=[0m434.803µs [3melapsed_secs[0m[2m=[0m0.000434803
+[2m2025-10-20T03:24:57.131485Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m SIGINT received; starting forced shutdown
+[2m2025-10-20T03:24:57.135366Z[0m [32m INFO[0m [2mactix_server::accept[0m[2m:[0m accept thread stopped
+[2m2025-10-20T03:24:57.135580Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T03:24:57.135580Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T03:24:57.135582Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T03:24:57.135581Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T03:24:57.135621Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T03:24:57.135630Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T03:24:57.135676Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T03:24:57.135679Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T03:24:58.100388Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m Ứng dụng đã khởi động!
+[2m2025-10-20T03:24:58.138746Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m 🚀 Server running on port 8080
+[2m2025-10-20T03:24:58.139018Z[0m [32m INFO[0m [2mactix_server::builder[0m[2m:[0m starting 8 workers
+[2m2025-10-20T03:24:58.139053Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m Actix runtime found; starting in Actix runtime
+[2m2025-10-20T03:24:58.139069Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m starting service: "actix-web-service-127.0.0.1:8080", workers: 8, listening on: 127.0.0.1:8080
+[2m2025-10-20T03:25:44.154626Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m SIGINT received; starting forced shutdown
+[2m2025-10-20T03:25:44.155093Z[0m [32m INFO[0m [2mactix_server::accept[0m[2m:[0m accept thread stopped
+[2m2025-10-20T03:25:44.155139Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T03:25:44.155259Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T03:25:44.155664Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T03:25:44.155741Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T03:25:44.155776Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T03:25:44.155806Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T03:25:44.155827Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T03:25:44.155853Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T03:25:53.388772Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m Ứng dụng đã khởi động!
+[2m2025-10-20T03:25:53.417718Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m 🚀 Server running on port 8080
+[2m2025-10-20T03:25:53.417983Z[0m [32m INFO[0m [2mactix_server::builder[0m[2m:[0m starting 8 workers
+[2m2025-10-20T03:25:53.418036Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m Actix runtime found; starting in Actix runtime
+[2m2025-10-20T03:25:53.418057Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m starting service: "actix-web-service-127.0.0.1:8080", workers: 8, listening on: 127.0.0.1:8080
+[2m2025-10-20T04:38:40.198046Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m SIGINT received; starting forced shutdown
+[2m2025-10-20T04:38:40.208676Z[0m [32m INFO[0m [2mactix_server::accept[0m[2m:[0m accept thread stopped
+[2m2025-10-20T04:38:40.209476Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T04:38:40.209476Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T04:38:40.209476Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T04:38:40.209527Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T04:38:40.209527Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T04:38:40.209556Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T04:38:40.209581Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T04:38:40.209620Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T04:38:53.334179Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m Ứng dụng đã khởi động!
+[2m2025-10-20T04:38:53.405665Z[0m [32m INFO[0m [2muntitled[0m[2m:[0m 🚀 Server running on port 8080
+[2m2025-10-20T04:38:53.405926Z[0m [32m INFO[0m [2mactix_server::builder[0m[2m:[0m starting 8 workers
+[2m2025-10-20T04:38:53.405972Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m Actix runtime found; starting in Actix runtime
+[2m2025-10-20T04:38:53.405996Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m starting service: "actix-web-service-127.0.0.1:8080", workers: 8, listening on: 127.0.0.1:8080
+[2m2025-10-20T06:48:47.433727Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m SIGINT received; starting forced shutdown
+[2m2025-10-20T06:48:47.439788Z[0m [32m INFO[0m [2mactix_server::accept[0m[2m:[0m accept thread stopped
+[2m2025-10-20T06:48:47.440160Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T06:48:47.441889Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T06:48:47.440512Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T06:48:47.441948Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T06:48:47.442347Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T06:48:47.443215Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T06:48:47.443491Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker
+[2m2025-10-20T06:48:47.443674Z[0m [32m INFO[0m [2mactix_server::worker[0m[2m:[0m shutting down idle worker

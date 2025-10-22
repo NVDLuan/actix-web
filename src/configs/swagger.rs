@@ -5,8 +5,28 @@ use utoipa::OpenApi;
 use utoipa_swagger_ui::SwaggerUi;
 #[derive(OpenApi)]
 #[openapi(
-    paths(register_user, get_all_users, login),
-    components(schemas(NewUser, LoginRequest))
+    paths(
+        register_user,
+        get_all_users,
+        login,
+        refresh_token,
+        forgot_password,
+        reset_password,
+        change_password,
+        update_profile
+    ),
+    components(schemas(
+        NewUser,
+        LoginRequest,
+        LoginResponse,
+        RefreshTokenRequest,
+        TokenResponse,
+        ForgotPasswordRequest,
+        ResetPasswordRequest,
+        ChangePasswordRequest,
+        UpdateProfileRequest,
+        UserResponse
+    ))
 )]
 pub struct ApiDoc;
 
